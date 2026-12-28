@@ -42,7 +42,7 @@ frontend/                 React + TypeScript SPA
   src/*.test.ts(x)         Vitest + React Testing Library tests
 docker-compose.yml         PostgreSQL 16 + backend + frontend (nginx)
 scripts/smoke-test.sh      End-to-end HTTP API verification
-docs/                      PDF report
+docs/Campus_Issue_Tracker_Report.pdf   Submitted project report
 ```
 
 ## Prerequisites
